@@ -1,0 +1,10 @@
+const card = {
+    image :"../shashank",
+    heading : "software engineer",
+    technicalSkills : {
+        javascript : ["React", "Node Js", " Mongodv"],
+        java :["springBoot"]
+    }
+}
+
+console.log(card.technicalSkills.javascript[1])
