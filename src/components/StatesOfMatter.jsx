@@ -38,13 +38,15 @@ const StatesOfMatter = () => {
   return (
     <>
       <div className="container">
-        <div>Temperature {temperature}</div>
-        <img src={state.image} alt={state.state} height={100} width={100} />
-        <div>State {state.state}</div>
-        <div className="button-container">
-          <button onClick={IncreaseTemp}>Heat</button>
-          <button onClick={DecreaseTemp}>Cool</button>
-          <button onClick={ResetTemp}>Reset</button>
+        <div className="background">
+          <div>Temperature {temperature}</div>
+          <img src={state.image} alt={state.state} height={100} width={100} />
+          <div>State {state.state}</div>
+          <div className="button-container">
+            <button onClick={IncreaseTemp}>Heat</button>
+            <button onClick={DecreaseTemp}>Cool</button>
+            <button onClick={ResetTemp}>Reset</button>
+          </div>
         </div>
       </div>
     </>
